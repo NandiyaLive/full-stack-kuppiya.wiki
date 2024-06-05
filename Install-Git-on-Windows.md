@@ -1,4 +1,4 @@
-# Install Git on Windows and Configure It for Terminal and PowerShell
+Install Git on Windows and Configure It for Terminal and PowerShell
 
 ## Step 1: Download Git
 
