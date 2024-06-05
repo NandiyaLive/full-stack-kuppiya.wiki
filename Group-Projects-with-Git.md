@@ -1,3 +1,4 @@
+Collaborating on a Group Project with a Shared Git Repository
 ## Step 1: Setting Up the Repository
 
 1. **Clone the repository**:
