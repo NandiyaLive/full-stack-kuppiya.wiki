@@ -1,5 +1,3 @@
-# Full Stack Git Kuppiya Wiki
-
 ## Git
 * [Install Git on Windows](https://github.com/NandiyaLive/full-stack-kuppiya/wiki/Install-Git-on-Windows)
 * [Creating a New Git Repository](https://github.com/NandiyaLive/full-stack-kuppiya/wiki/Creating-a-New-Git-Repository)
