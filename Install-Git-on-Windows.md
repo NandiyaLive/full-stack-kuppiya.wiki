@@ -37,7 +37,7 @@ Install Git on Windows and Configure It for Terminal and PowerShell
 3. **Complete the installation**:
    - Click "Install" and wait for the installation to complete. Once done, click "Finish."
 
-## Additional Step: If You Didn't Choose "Git from the command line and also from 3rd-party software"
+## Additional Step: Adding Git to the system PATH manually.
 
 If you didn't choose the option "Git from the command line and also from 3rd-party software" during installation, you need to add Git to your system PATH manually.
 
