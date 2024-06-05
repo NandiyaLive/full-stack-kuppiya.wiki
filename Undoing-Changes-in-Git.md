@@ -87,3 +87,44 @@
      ```sh
      git checkout <commit-hash> -- <file>
      ```
+
+
+## Completely empty a remote Git repository
+
+### 1. Create a New Repository Locally
+Create a new directory and initialize a Git repository. Add your files and make the initial commit.
+```sh
+mkdir foo
+cd foo
+git init
+```
+
+### 2. Add your files and make the initial commit
+```sh
+git add .
+git commit -m "Initial commit"
+```
+
+### 3. Set Up Remote
+Add the URL of the remote repository as the origin and set the upstream branch for your local master branch to track the remote master branch.
+
+```sh
+git remote add origin <url-of-remote>
+git branch --set-upstream-to=origin/master master
+```
+
+### 4. Push New History
+
+Force-push your new commit history to the remote repository.
+
+```sh
+git push -f origin master
+```
+
+### 5. Delete Obsolete Remote Branches (Optional)
+
+If needed, delete any obsolete remote branches.
+
+```sh
+git push origin :deprecated-branch
+```
