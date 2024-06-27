@@ -128,3 +128,11 @@ If needed, delete any obsolete remote branches.
 ```sh
 git push origin :deprecated-branch
 ```
+## Remove a .env File from git history
+
+```
+git filter-branch --index-filter "git rm -rf --cached --ignore-unmatch .env" HEAD
+```
+```
+git push --force
+```
