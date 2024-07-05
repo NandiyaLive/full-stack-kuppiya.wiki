@@ -20,15 +20,15 @@ If you need to start over with a Git repository, you don't necessarily have to r
 ### 3. Set Up Remote
 - Add the URL of the remote repository as the origin and set the upstream branch for your local master branch to track the remote master branch.
     ```sh
-       git branch -M main
-       git remote add origin <url-of-remote>
-       git push -u origin main
+    git branch -M main
+    git remote add origin <url-of-remote>
+    git branch --set-upstream-to=origin/main main
     ```
 
 ### 4. Push New History
 - Force-push your new commit history to the remote repository.
     ```sh
-    git push -f origin master
+    git push -f origin main
     ```
 
 ### 5. Delete Obsolete Remote Branches (Optional)
